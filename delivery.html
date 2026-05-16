@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laor Food Delivery</title>
+  <link rel="stylesheet" href="delivery.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Fast & Fresh</p>
+        <h1>Laor Food Delivery</h1>
+      </div>
+      <button id="cartToggle" class="cart-button">
+        Cart <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h2>Order your favorite meals in minutes</h2>
+          <p>Select menu items, add extras, and place your delivery order instantly.</p>
+        </div>
+      </section>
+
+      <section class="menu-grid" id="menuGrid"></section>
+
+      <aside class="cart-panel hidden" id="cartPanel">
+        <div class="cart-header">
+          <h2>Your Cart</h2>
+          <button id="closeCart" class="close-cart">×</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="subtotal">$0.00</span>
+          </div>
+          <button id="checkoutButton" class="checkout-button">Place Order</button>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="delivery.js"></script>
+</body>
+</html>

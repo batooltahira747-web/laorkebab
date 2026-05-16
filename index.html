@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laor Kebab</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Laor Kebab</h1>
+      <p>Build your perfect kebab with fresh toppings and tasty sauces.</p>
+    </header>
+
+    <main>
+      <section class="menu-card">
+        <h2>Choose your kebab</h2>
+        <div class="options">
+          <button class="option active" data-value="classic">Classic Kebab</button>
+          <button class="option" data-value="spicy">Spicy Kebab</button>
+          <button class="option" data-value="veggie">Veggie Kebab</button>
+        </div>
+      </section>
+
+      <section class="build-card">
+        <h2>Customize your order</h2>
+        <div class="field-group">
+          <label for="bread">Bread type</label>
+          <select id="bread">
+            <option value="pita">Pita</option>
+            <option value="wrap">Wrap</option>
+            <option value="flatbread">Flatbread</option>
+          </select>
+        </div>
+
+        <div class="field-group toppings-group">
+          <span>Choose toppings</span>
+          <label><input type="checkbox" value="Tomato" checked /> Tomato</label>
+          <label><input type="checkbox" value="Onion" /> Onion</label>
+          <label><input type="checkbox" value="Lettuce" checked /> Lettuce</label>
+          <label><input type="checkbox" value="Pickles" /> Pickles</label>
+          <label><input type="checkbox" value="Feta" /> Feta</label>
+        </div>
+
+        <div class="field-group">
+          <label for="sauce">Sauce</label>
+          <select id="sauce">
+            <option value="garlic">Garlic Sauce</option>
+            <option value="hot">Hot Sauce</option>
+            <option value="yogurt">Yogurt Sauce</option>
+          </select>
+        </div>
+
+        <div class="summary" id="summary">
+          <h3>Your kebab summary</h3>
+          <p id="summary-text">Classic Kebab in Pita with Tomato, Lettuce and Garlic Sauce.</p>
+        </div>
+
+        <button id="orderButton" class="order-button">Place Order</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
